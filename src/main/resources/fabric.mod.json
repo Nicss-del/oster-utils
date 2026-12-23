@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "osterutils",
+  "version": "1.0.0",
+  "name": "Oster Utils",
+  "description": "PvP Utils und eigenes Wetter. Menü mit Rechts-Shift.",
+  "environment": "client",
+  "entrypoints": { "client": ["oster.OsterUtils"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
